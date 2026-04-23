@@ -94,7 +94,9 @@ console.log()
 
 // 15. Obtener el primer elemento que cumple una condición
 // Enunciado: Dado un array de números y un valor, encuentra el primer número que sea mayor al valor dado.
-
+console.log('Décimo quinto ejecericio:');
+console.log(numeros.find(num => num > 90));
+console.log()
 
 // 16. Imprimir cada elemento del array
 // Enunciado: Dado un array de números, recorre el array e imprime cada uno de sus elementos en la consola.
