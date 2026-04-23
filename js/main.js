@@ -112,3 +112,5 @@ console.log()
 
 // 18. Convertir un array de nombres en mayúsculas
 // Enunciado: Dado un array de nombres (strings), genera un nuevo array donde cada nombre esté en mayúsculas.
+const nombres = ['Benito', 'Camelas', 'Mari', 'Conde', 'Playa', 'Joseba', 'Cilarte'];
+console.log(nombres.map(nombre => nombre.toLocaleUpperCase()));
