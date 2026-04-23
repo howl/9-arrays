@@ -15,7 +15,10 @@ console.log();
 
 // 3. Agregar un elemento al inicio del array
 // Enunciado: Agrega un elemento al inicio de un array y devuelve el array actualizado.
-
+console.log('Tercer ejecericio:');
+numeros.unshift(42);
+console.log(numeros);
+console.log();
 
 // 4. Eliminar el primer elemento del array
 // Enunciado: Elimina el primer elemento de un array y devuelve el array resultante.
