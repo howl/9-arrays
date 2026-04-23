@@ -62,7 +62,10 @@ console.log();
 
 // 10. Reemplazar un elemento en un array
 // Enunciado: Dado un array, reemplaza un elemento en un índice específico por otro y devuelve el array modificado.
-
+console.log('Décimo ejecericio:');
+numeros[2] = 70;
+console.log(numeros);
+console.log();
 
 // 11. Sumar todos los elementos del array
 // Enunciado: Dado un array de números, suma todos sus elementos y devuelve el resultado.
