@@ -22,7 +22,10 @@ console.log();
 
 // 4. Eliminar el primer elemento del array
 // Enunciado: Elimina el primer elemento de un array y devuelve el array resultante.
-
+console.log('Cuarto ejecericio:');
+numeros.shift();
+console.log(numeros);
+console.log();
 
 // 5. Agregar un elemento al final del array
 // Enunciado: Agrega un elemento al final de un array y devuelve el array actualizado.
