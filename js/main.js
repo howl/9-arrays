@@ -75,7 +75,9 @@ console.log();
 
 // 12. Multiplicar todos los elementos del array
 // Enunciado: Dado un array de números, multiplica cada elemento por un valor específico y devuelve el nuevo array.
-
+console.log('Duodécimo ejecericio:');
+console.log(numeros.reduce((acc, num) => acc * num, 1));
+console.log();
 
 // 13. Filtrar números mayores a un valor
 // Enunciado: Dado un array de números y un valor, devuelve un nuevo array con los números que sean mayores a ese valor.
