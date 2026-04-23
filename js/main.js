@@ -9,7 +9,9 @@ console.log();
 
 // 2. Obtener el último elemento del array
 // Enunciado: Dado un array, retorna el último elemento del mismo.
-
+console.log('Segundo ejecericio:');
+console.log(numeros[numeros.length - 1]);
+console.log();
 
 // 3. Agregar un elemento al inicio del array
 // Enunciado: Agrega un elemento al inicio de un array y devuelve el array actualizado.
