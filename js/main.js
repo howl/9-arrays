@@ -49,7 +49,10 @@ console.log();
 
 // 8. Encontrar si un array incluye un elemento
 // Enunciado: Dado un array y un elemento, verifica si el array contiene ese elemento.
-
+console.log('Octavo ejecericio:');
+console.log(numeros.includes(32));
+console.log(numeros.includes(48));
+console.log();
 
 // 9. Buscar el índice de un elemento
 // Enunciado: Dado un array y un elemento, encuentra el índice de la primera aparición de dicho elemento.
