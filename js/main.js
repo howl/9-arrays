@@ -106,7 +106,9 @@ console.log()
 
 // 17. Crear un array con el doble de cada número
 // Enunciado: Dado un array de números, genera un nuevo array en el que cada número sea el doble de su valor original.
-
+console.log('Décimo séptimo ejecericio:');
+console.log(numeros.map(num => num * 2));
+console.log()
 
 // 18. Convertir un array de nombres en mayúsculas
 // Enunciado: Dado un array de nombres (strings), genera un nuevo array donde cada nombre esté en mayúsculas.
