@@ -100,7 +100,9 @@ console.log()
 
 // 16. Imprimir cada elemento del array
 // Enunciado: Dado un array de números, recorre el array e imprime cada uno de sus elementos en la consola.
-
+console.log('Décimo sexto ejecericio:');
+numeros.forEach(num => console.log(num));
+console.log()
 
 // 17. Crear un array con el doble de cada número
 // Enunciado: Dado un array de números, genera un nuevo array en el que cada número sea el doble de su valor original.
