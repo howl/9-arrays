@@ -81,7 +81,9 @@ console.log();
 
 // 13. Filtrar números mayores a un valor
 // Enunciado: Dado un array de números y un valor, devuelve un nuevo array con los números que sean mayores a ese valor.
-
+console.log('Décimo tercero ejecericio:');
+console.log(numeros.filter(num => num > 50));
+console.log()
 
 // 14. Verificar si todos los elementos son mayores a un número
 // Enunciado: Dado un array de números y un valor, verifica si todos los elementos del array son mayores a ese valor.
