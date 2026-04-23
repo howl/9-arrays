@@ -29,7 +29,10 @@ console.log();
 
 // 5. Agregar un elemento al final del array
 // Enunciado: Agrega un elemento al final de un array y devuelve el array actualizado.
-
+console.log('Quinto ejecericio:');
+numeros.push(69);
+console.log(numeros);
+console.log();
 
 // 6. Eliminar el último elemento del array
 // Enunciado: Elimina el último elemento de un array y devuelve el array resultante.
