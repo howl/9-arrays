@@ -3,7 +3,9 @@ const numeros2 = [76, 43, 83, 21];
 
 // 1. Obtener el primer elemento del array
 // Enunciado: Dado un array, retorna el primer elemento del mismo.
-
+console.log('Primer ejecericio:');
+console.log(numeros[0]);
+console.log();
 
 // 2. Obtener el último elemento del array
 // Enunciado: Dado un array, retorna el último elemento del mismo.
