@@ -56,7 +56,9 @@ console.log();
 
 // 9. Buscar el índice de un elemento
 // Enunciado: Dado un array y un elemento, encuentra el índice de la primera aparición de dicho elemento.
-
+console.log('Noveno ejecericio:');
+console.log(numeros.indexOf(48));
+console.log();
 
 // 10. Reemplazar un elemento en un array
 // Enunciado: Dado un array, reemplaza un elemento en un índice específico por otro y devuelve el array modificado.
