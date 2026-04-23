@@ -36,7 +36,10 @@ console.log();
 
 // 6. Eliminar el último elemento del array
 // Enunciado: Elimina el último elemento de un array y devuelve el array resultante.
-
+console.log('Sexto ejecericio:');
+numeros.pop(42);
+console.log(numeros);
+console.log();
 
 // 7. Combinar dos arrays
 // Enunciado: Dado dos arrays, combínalos en uno solo y retorna el resultado.
