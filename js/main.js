@@ -87,7 +87,10 @@ console.log()
 
 // 14. Verificar si todos los elementos son mayores a un número
 // Enunciado: Dado un array de números y un valor, verifica si todos los elementos del array son mayores a ese valor.
-
+console.log('Décimo cuarto ejecericio:');
+console.log(numeros.every(num => num > 2));
+console.log(numeros.every(num => num > 30));
+console.log()
 
 // 15. Obtener el primer elemento que cumple una condición
 // Enunciado: Dado un array de números y un valor, encuentra el primer número que sea mayor al valor dado.
