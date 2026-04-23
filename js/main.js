@@ -43,7 +43,9 @@ console.log();
 
 // 7. Combinar dos arrays
 // Enunciado: Dado dos arrays, combínalos en uno solo y retorna el resultado.
-
+console.log('Séptimo ejecericio:');
+console.log(numeros.concat(numeros2));
+console.log();
 
 // 8. Encontrar si un array incluye un elemento
 // Enunciado: Dado un array y un elemento, verifica si el array contiene ese elemento.
